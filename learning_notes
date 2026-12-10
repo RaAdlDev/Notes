@@ -4,6 +4,13 @@ Linux work and its distros work almost the same, shell and command talking, they
 with only config files that needs to be edited if you want to change something, using terminal editors like nano.
 This room was easy because I have already worked with linux, anyways I have some problems in making file partitions in the past but this room is pretty basic.
 I enhanced my knowledge and learn more useful commands like grep, cat, less and reading syestem logs.
+
+
 Windows and AD fundamentals:
 Windows management is completely different from linux, in my eyes it is more complicated and corporative, it has more management features.
-I have to admit, I strugled in this room and was a little overwhelming, so much topics and applications, anyways I learned a lot of how windows can manage a company with some usefull tools
+I have to admit, I strugled in this room and was a little overwhelming, so much topics and applications, anyways I learned a lot of how windows can manage a company using the Active Directory Domain System, organising by groups 
+and persons and customizing the permissions, how a big company can control worker's devices using trees and forest structures. Also I have learned how are the security settings of windows, 
+its firewall (I didn't like how low customizable is it ), shadow copies for backups and the importance of the updates.
+Now I know that windows is a wonderful OS for large companys and it have lots of tools dedicated to customize security and access references.
+I liked this room tough I have strugled a little specially in the recap trying to remember concepts.
+I acquired a lot of new knowdelge relating to cybersecurity and company functions in windows that I wasn't aware of.
