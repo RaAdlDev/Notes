@@ -17,7 +17,11 @@ I liked this room tough I have strugled a little specially in the recap trying t
 I acquired a lot of new knowdelge relating to cybersecurity and company functions in windows that I wasn't aware of.
 
 -Networking:
-One of my favorite topics, at first is was completely unknown. I learned why protocols exists and what happens if
+One of my favorite topics, at first is was completely unknown. I learned what problem does the protocols solve and the function of each one, the OSI model, 
+the function of devices like modems, routers, hubs, switchers, firewalls. The software used to scan networks like wireshaark and tcpdump, how to read its data and the importance of secure protocols that use SSL and
+TLS.
+After this room I understand why this is one of the basic topics in cybersecurity, and how protocols allows us to communicate and most important in a secure way.
+Finally I used netwaork scanners like nmap and the ones in metasploit.
 
 -Cryptography:
 
