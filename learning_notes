@@ -24,6 +24,11 @@ After this room I understand why this is one of the basic topics in cybersecurit
 Finally I used netwaork scanners like nmap and the ones in metasploit.
 
 -Cryptography:
+This is one of the most interesting topics, specially RSA algorithm using a very clever key exange of semi prime numbers to create a very secure way to transport info. The hashing that I used to used to use when
+I was into backend development and the differents types of hashing, the role that salt plays in this hashes and how jhon the ripper and haashcat tries to guess what is the hashed info, using the famous
+rokyou.txt.
+This was a very complex topic for me, not difficult but complex, mostly because it was very new, but I loved how the info is secured whit only maths and how well it works.
+I struggled in the use of the crack tools because it was a little tedious to identify the hash.
 
 -Metasploit:
 Metasploit is a wonderful tool, you can search for exploits, payloads, auxiliary tools, evasion etc. Is like having your own library for exploits. The search tool is excelent and there is lots of modules,
