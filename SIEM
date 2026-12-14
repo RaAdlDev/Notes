@@ -1,1 +1,4 @@
-
+What went wrong?
+I strugled a lot in setting up the agent in the target machine, I had to edit the ossec config file becausae it wasn't pointing to the server IP, also I was fighting with a command and finally I realize that I had
+an extra ~ that was screwing the path to the file. Also I didn't knew that I need different devices one for the server and another as the target and I was trying to connect an agent in the same server, so I use docker
+in my main machine to host the server and a ubuntu vm as the target.
