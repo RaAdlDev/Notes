@@ -32,5 +32,6 @@ I struggled in the use of the crack tools because it was a little tedious to ide
 
 -Metasploit:
 Metasploit is a wonderful tool, you can search for exploits, payloads, auxiliary tools, evasion etc. Is like having your own library for exploits. The search tool is excelent and there is lots of modules,
-I liked the way in how metasploit organises a module, you configure options an just run instead of using interminable flags. This is great
+I liked the way in how metasploit organises a module, you configure options an just run instead of using interminable flags. Also I learned how to use the metasploit database to make a multi target attack a 
+lot more easier.
 This room was easy and fun I realized how big are the vulnerabilities of services and devices.
