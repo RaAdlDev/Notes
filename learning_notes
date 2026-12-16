@@ -33,5 +33,8 @@ I struggled in the use of the crack tools because it was a little tedious to ide
 -Metasploit:
 Metasploit is a wonderful tool, you can search for exploits, payloads, auxiliary tools, evasion etc. Is like having your own library for exploits. The search tool is excelent and there is lots of modules,
 I liked the way in how metasploit organises a module, you configure options an just run instead of using interminable flags. Also I learned how to use the metasploit database to make a multi target attack a 
-lot more easier.
-This room was easy and fun I realized how big are the vulnerabilities of services and devices.
+lot more easier. And finally one of my favorite features of this tool, msfvenom, this tool allows you to create payloads, you just specify the type using -p <platform>/<arch>/<agent>/<connection>, then you can 
+format the output as a stand alone or a raw format, even it can enode the payload using the -e flag, with msfvenom I created an attack to a vulnerable VM where I created a reverse shell payload with a .elf format,
+I retrieve the payload using a wget request to the attack machine that had already a service running, while listening with a handler in the attack box I executed the .elf file, 
+as a result I took control with meterpreter.
+This room was easy and fun I realized how big are the vulnerabilities of services and devices, and the whide variety of exploits and how customized it could be depending on the payload.
