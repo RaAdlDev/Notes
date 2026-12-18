@@ -1,4 +1,7 @@
 What went wrong?
+First I had a problem with the clipboard because it wasn't working with my main machine clipboard, I checked the bidirectional settings and nothing changed, it was one of my firsts times using Virtual Box
+so I needed to do some research, after a long time I find that the problem was the missing VM aditions image inside the machine, it was settled up in empty, I noticed when I wanted to update it and the folder /mnt/cdrom
+was empty, so I simply went to the storage settings of the machine and changed the empty spot for the additions .iso image.
 I strugled a lot in setting up the agent in the target machine, I had to edit the ossec config file becausae it wasn't pointing to the server IP, also I was fighting with a command and finally I realize that I had
 an extra ~ that was screwing the path to the file. Also I didn't knew that I need different devices one for the server and another as the target and I was trying to connect an agent in the same server, so I use docker
 in my main machine to host the server and a ubuntu vm as the target.
