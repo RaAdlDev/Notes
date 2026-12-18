@@ -7,4 +7,4 @@ an extra ~ that was screwing the path to the file. Also I didn't knew that I nee
 in my main machine to host the server and a ubuntu vm as the target.
 
 In the next day that I tried to deploy the agents again, the deployment failed, it wasn't connecting to the Docker server, the systemctl was successful but somehow it keept failing so I checked the container connection
-and finally after some time wasted I realized that the IP adress was wrong
+and finally after some time wasted I realized that the IP adress was wrong, I used a host-only virtual adapter IP, and not the local LAN IP
