@@ -16,3 +16,5 @@ After that I ran an nmap scan using tcp connections: nmap -sT <IP-TARGET>/24 and
 a large ammount of tcp connections
 
 Then I simply created a new user, and the SIEM detected it as a mid severity, adding it to the threat hunting space along the shh attempts, our machine is suffering a massive attack
+
+Suddenly a false positive reached my SIEM while trying to pull a file deletion log, a false trojan
