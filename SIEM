@@ -8,3 +8,9 @@ in my main machine to host the server and a ubuntu vm as the target.
 
 In the next day that I tried to deploy the agents again, the deployment failed, it wasn't connecting to the Docker server, the systemctl was successful but somehow it keept failing so I checked the container connection
 and finally after some time wasted I realized that the IP adress was wrong, I used a host-only virtual adapter IP, and not the local LAN IP
+
+Exploring:
+First I ran a hydra attack over ssh to the target: hydra -l <user> -P rockyou.txt ssh://<IP-TARGET> and inmediatly the SIEM detected it as a mid severity with a rate of 8 and as a brute-force attack
+
+After that I ran an nmap scan using tcp connections: nmap -sT <IP-TARGET>/24 and this was targeted in the siem as a low severity with a rating of 4, and also consulting in statics the tcp sessions they were reporting
+a large ammount of tcp connections
