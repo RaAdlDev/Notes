@@ -17,5 +17,15 @@ a large ammount of tcp connections
 
 Then I simply created a new user, and the SIEM detected it as a mid severity, adding it to the threat hunting space along the shh attempts, our machine is suffering a massive attack
 
-Suddenly a false positive reached my SIEM while trying to pull the FIle Integrity Monitoring, a false trojan, it fired because it found matching string with known ubuntu regexes, but to declare it as a false 
-positive I nededed to prove it that indeed it was false
+Suddenly a false positive reached my SIEM while trying to pull the File Integrity Monitoring, a false trojan, it fired because it found matching string with known ubuntu regexes, but to declare it as a false 
+positive I nededed to prove it that indeed it was false. The alert was a trojan alert from the wazuh manager with a severity of 7, rootckeck rule 510. 
+
+-First I run ls -ld /bin /usr/bin → /bin -> usr/bin 
+  that confirmed that /bin is a shortcut to usr/bin
+-Then I checked to which package it belongs using dpkg -S /usr/bin/chfn → passwd: /usr/bin/chfn:
+-It confirmed that it was a package from passwd
+-Finally I check if the file was modified using: dpkg -V passwd The empty output confirmed that I was right, it was a false positive:
+  vboxuser@Ubuntu:~$ dpkg -V passwd
+  ls -ld /bin /usr/bin
+  lrwxrwxrwx 1 root root     7 Apr 20  2026 /bin -> usr/bin
+  drwxr-xr-x 2 root root 53248 Dec 19 22:15 /usr/bin
