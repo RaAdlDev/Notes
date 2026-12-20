@@ -20,11 +20,9 @@ After that I ran an nmap scan using tcp connections: nmap -sT <IP-TARGET>/24 and
 
 Then I simply created a new user, and the SIEM detected it as a mid severity, adding it to the threat hunting space along the shh attempts, the SIEM was detecting a massive brute-forcing attack.
 
-<img width="467" height="215" alt="failed logins" src="https://github.com/user-attachments/assets/fb7e39e2-affd-4677-8802-30126520a8b7" />
-
 <img width="777" height="447" alt="Multiple failed logins" src="https://github.com/user-attachments/assets/5310f3b7-5bbb-4a83-964c-ea4a381cde64" />
 
-When creating a new user the SIEM registered it as a mid severity threat
+When creating a new user the SIEM registered it as a mid severity threat with a rule of 8.
 <img width="1387" height="847" alt="User added log" src="https://github.com/user-attachments/assets/056639a0-7aea-4e94-8ba5-d08323d83c3e" />
 
 
