@@ -38,3 +38,6 @@ format the output as a stand alone or a raw format, even it can enode the payloa
 I retrieve the payload using a wget request to the attack machine that had already a service running, while listening with a handler in the attack box I executed the .elf file, 
 as a result I took control with meterpreter.
 This room was easy and fun I realized how big are the vulnerabilities of services and devices, and the whide variety of exploits and how customized it could be depending on the payload.
+Meterpreter is a payload that resides in memory via DDL injection.
+Dynamic Link Libraries: Are files that contain data and commands to share simultaneously on windows. Relaying on this allows meterpreter to bypass a lot of antiviruses.
+There are many different versions of meterpreter each designed for a different OS, network transfer protocol or systems inside the target.
