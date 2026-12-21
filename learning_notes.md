@@ -18,17 +18,16 @@ I acquired a lot of new knowdelge relating to cybersecurity and company function
 
 -Networking:
 One of my favorite topics, at first is was completely unknown. I learned what problem does the protocols solve and the function of each one, the OSI model, 
-the function of devices like modems, routers, hubs, switchers, firewalls. The software used to scan networks like wireshaark and tcpdump, how to read its data and the importance of secure protocols that use SSL and
-TLS.
+the function of devices like modems, routers, hubs, switchers, firewalls. The software used to scan networks like wireshaark and tcpdump, how to read its data and the importance of secure protocols that use SSL andTLS.
 After this room I understand why this is one of the basic topics in cybersecurity, and how protocols allows us to communicate and most important in a secure way.
 Finally I used netwaork scanners like nmap and the ones in metasploit.
 
 -Cryptography:
 This is one of the most interesting topics, specially RSA algorithm using a very clever key exange of semi prime numbers to create a very secure way to transport info. The hashing that I used to used to use when
-I was into backend development and the differents types of hashing, the role that salt plays in this hashes and how jhon the ripper and haashcat tries to guess what is the hashed info, using the famous
-rokyou.txt.
+I was into backend development and the differents types of hashing, the role that salt plays in this hashes and how  John the Ripper and hashcat tries to guess what is the hashed info, using the famous
+rokyou.txt
 This was a very complex topic for me, not difficult but complex, mostly because it was very new, but I loved how the info is secured whit only maths and how well it works.
-I struggled in the use of the crack tools because it was a little tedious to identify the hash.
+I struggled in the use of the crack tools because it was a little tedious to identify the hash, and defining the correct command sometimes was a little confusing.
 
 -Metasploit:
 Metasploit is a wonderful tool, you can search for exploits, payloads, auxiliary tools, evasion etc. Is like having your own library for exploits. The search tool is excelent and there is lots of modules,
