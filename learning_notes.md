@@ -39,4 +39,4 @@ as a result I took control with meterpreter.
 This room was easy and fun I realized how big are the vulnerabilities of services and devices, and the whide variety of exploits and how customized it could be depending on the payload.
 Meterpreter is a payload that resides in memory via DDL injection.
 Dynamic Link Libraries: Are files that contain data and commands to share simultaneously on windows. Relaying on this allows meterpreter to bypass a lot of antiviruses.
-There are many different versions of meterpreter each designed for a different OS, network transfer protocol or systems inside the target.
+There are many different versions of meterpreter each designed for a different OS, network transfer protocol or systems inside the target, running the help command is always recommendable because you can find many useful post-exploitation tools, and even load an external module or the python leanguage 
